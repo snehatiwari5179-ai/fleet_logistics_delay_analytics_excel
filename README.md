@@ -6,19 +6,11 @@ An end-to-end fleet logistics and delivery delay analysis project built in **Mic
 
  
 
----
-
- 
-
 ## Executive Dashboard Preview
 
  
 
-![Supply Chain & Logistics Analytics Dashboard](Dashboard_Preview/dashboard.png)
-
- 
-
----
+![Supply Chain & Logistics Analytics Dashboard](03_Dashboard_Preview/dashboard.png)
 
  
 
@@ -42,19 +34,11 @@ An end-to-end fleet logistics and delivery delay analysis project built in **Mic
 
  
 
----
-
- 
-
 ## KPI & Business Analysis Breakdown
 
  
 
-![KPI & Business Analysis](Dashboard_Preview/kpi_business_analysis.png)
-
- 
-
----
+![KPI & Business Analysis](03_Dashboard_Preview/kpi_business_analysis.png)
 
  
 
@@ -72,24 +56,28 @@ An end-to-end fleet logistics and delivery delay analysis project built in **Mic
 
  
 
----
-
- 
-
 ## Repository Structure
 
  
 
-```text
+* `01_Dataset/` — Raw smart logistics dataset (CSV)
 
-fleet_logistics_delay_analytics_excel/
+* `02_Excel_Workbook/` — Complete Excel 2010 workbook (`Raw Data`, `Cleaned Data`, `Data Quality Log`, `Data Dictionary`, Pivots, KPIs & `Dashboard`)
 
-├── 01_Dataset/ # Raw smart logistics dataset (CSV)
+* `03_Dashboard_Preview/` — High-resolution dashboard and KPI analysis screenshots
 
-├── 02_Excel_Workbook/ # Complete Excel 2010 workbook (Raw, Cleaned, Data Quality Log, Dictionary, Pivots, KPIs & Dashboard)
+* `README.md` — Project documentation and findings
 
-├── Dashboard_Preview/ # High-resolution dashboard and KPI analysis screenshots
+ 
 
-└── README.md # Project documentation and fi
+## Tools & Excel Techniques Used
 
-ndings
+ 
+
+* **Data Cleaning & Validation:** Dedicated `Raw Data`, `Cleaned Data`, `Data Quality Log`, and `Data Dictionary` tabs.
+
+* **Dynamic Formulas:** `COUNTIFS`, `SUMIFS`, `AVERAGEIFS`, and conditional logic for KPI cards and stockout risk flags.
+
+* **Interactive Visuals:** PivotTables, PivotCharts (Horizontal Bar, 100% Stacked Column, Doughnut, and Dual-Series
+
+Bar), and a connected `Asset_ID` Slicer.
